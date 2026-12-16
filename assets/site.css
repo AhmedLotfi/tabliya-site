@@ -1,0 +1,60 @@
+/* Tabliya: Oasis Feast site (support and privacy, English and Arabic). Colours follow the game's cards: navy panels,
+   saffron titles, cream text, teal buttons. Fonts are the game's own, served from this site (SIL Open Font License 1.1,
+   see OFL_BalooBhaijaan2.txt and OFL_Cairo.txt). */
+@font-face { font-family: "Baloo Bhaijaan 2"; src: url("BalooBhaijaan2-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Cairo"; src: url("Cairo-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Cairo"; src: url("Cairo-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+:root { color-scheme: dark; --navy: #11153A; --panel: #1A2050; --line: rgba(246, 185, 59, .45); --saffron: #F6B93B;
+  --saffron-light: #FFD27A; --cream: #FFF6E6; --muted: #BCC1DA; --teal: #1FA394; --teal-light: #4CC8B8; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: linear-gradient(180deg, #1B2152 0, var(--navy) 440px); background-color: var(--navy);
+  color: var(--cream); font: 17px/1.65 "Cairo", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+a { color: var(--saffron-light); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--saffron); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 22px; }
+
+header { text-align: center; padding: 36px 0 8px; }
+header .icon { width: 96px; height: 96px; border-radius: 22px; display: block; margin: 0 auto 14px;
+  box-shadow: 0 0 0 3px rgba(246, 185, 59, .6), 0 10px 28px rgba(0, 0, 0, .45); }
+.game { font: 700 clamp(28px, 8.6vw, 40px)/1.15 "Baloo Bhaijaan 2", "Cairo", sans-serif; color: var(--saffron); margin: 0;
+  text-shadow: 0 3px 0 #6B3A0C; }
+.game a { color: inherit; text-decoration: none; }
+.maker { color: var(--muted); margin: 6px 0 0; }
+
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 22px 0 6px; }
+nav a { font: 700 18px/1 "Baloo Bhaijaan 2", "Cairo", sans-serif; text-decoration: none; color: var(--cream);
+  padding: 12px 22px; border-radius: 999px; border: 2px solid var(--line); min-height: 44px; display: inline-flex; align-items: center; }
+nav a[aria-current="page"] { background: linear-gradient(180deg, #FFD978, #F2A922); color: #2A1606; border-color: #FFE7A6; }
+nav a.lang { border-color: rgba(76, 200, 184, .7); color: var(--teal-light); }
+
+main { padding: 18px 0 40px; }
+h1, h2 { font-family: "Baloo Bhaijaan 2", "Cairo", sans-serif; font-weight: 700; }
+h1 { color: var(--saffron); font-size: 30px; line-height: 1.2; margin: 18px 0 4px; }
+h2 { color: var(--saffron-light); font-size: 23px; line-height: 1.3; margin: 34px 0 8px; }
+h3 { font-size: 18px; margin: 22px 0 4px; color: var(--cream); font-weight: 700; }
+p { margin: 0 0 12px; }
+.lead { font-size: 18px; text-align: center; color: #EEF0FA; margin: 18px auto 0; max-width: 600px; }
+.updated { color: var(--muted); font-size: 15px; margin-bottom: 22px; }
+.ui { font-weight: 700; color: var(--saffron-light); }
+
+.card { background: var(--panel); border: 2px solid var(--line); border-radius: 18px; padding: 20px 22px; margin: 26px 0 0; }
+.card h2 { margin-top: 0; }
+.email { font: 700 min(24px, calc(7.4vw - 6px))/1.3 "Baloo Bhaijaan 2", "Cairo", sans-serif; color: var(--saffron); overflow-wrap: anywhere; }
+.card .note { color: var(--muted); margin: 10px 0 0; font-size: 16px; }
+
+.faq h3 { border-top: 1px solid rgba(188, 193, 218, .18); padding-top: 18px; }
+.faq h3:first-of-type { border-top: 0; padding-top: 0; }
+
+footer { border-top: 1px solid rgba(188, 193, 218, .18); padding: 22px 0 40px; color: var(--muted); font-size: 15px;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; }
+footer > * { white-space: nowrap; }
+footer a { color: var(--muted); }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+
+@media (max-width: 420px) {
+  body { font-size: 16.5px; }
+  .card { padding: 18px 16px; }
+  h1 { font-size: 27px; }
+  nav a { padding: 12px 18px; }
+}
